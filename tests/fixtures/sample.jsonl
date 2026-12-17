@@ -1,0 +1,4 @@
+{"id": 1, "event": "login", "ok": true}
+
+{"id": 2, "event": "purchase", "amount": 50}
+{"id": 3, "event": "logout", "ok": true}

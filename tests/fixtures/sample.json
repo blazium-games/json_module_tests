@@ -1,0 +1,14 @@
+{
+	"app": "blazium",
+	"version": 2,
+	"enabled": true,
+	"empty": null,
+	"nested": {
+		"title": "Sample Config",
+		"tags": ["core", "json", "autowork"]
+	},
+	"items": [
+		{"id": 10, "name": "sword"},
+		{"id": 20, "name": "shield"}
+	]
+}
